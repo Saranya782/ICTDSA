@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pokemon Type Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Pokemon Type Predictor</h1>
+
+        <h2>Discover Your Pokemon's Primary Type!</h2>
+
+        <p>
+            This application uses Machine Learning to predict
+            the primary type of a Pokemon based on its physical
+            characteristics and combat statistics.
+        </p>
+
+        <p>
+            Enter Pokemon attributes such as HP, Attack,
+            Defense, Height, Weight and Base Experience
+            to get a predicted Pokemon type.
+        </p>
+
+        <a href="/predict" class="btn">
+            Start Prediction
+        </a>
+    </div>
+
+</body>
+
+</html>

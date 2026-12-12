@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pokemon Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Pokemon Type Prediction</h1>
+
+        <p>Enter the Pokemon statistics below.</p>
+
+        {% if error %}
+        <p class="error">{{ error }}</p>
+        {% endif %}
+
+        <form action="/predict" method="POST">
+
+            <label>HP:</label>
+            <input type="number" name="hp" min="0" max="255" step="any" required>
+
+            <label>Attack:</label>
+            <input type="number" name="attack" min="0" max="190" step="any" required>
+
+            <label>Defense:</label>
+            <input type="number" name="defense" min="0" max="250" step="any" required>
+
+            <label>Height (dm):</label>
+            <input type="number" name="height" min="0" step="any" required>
+
+            <label>Weight (hg):</label>
+            <input type="number" name="weight" min="0" step="any" required>
+
+            <label>Base Experience:</label>
+            <input type="number" name="base_experience" min="0" step="any" required>
+
+            <button type="submit">
+                Predict Pokemon Type
+            </button>
+
+        </form>
+
+        <a href="/">Back to Home</a>
+
+    </div>
+
+</body>
+
+</html>

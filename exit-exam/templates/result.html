@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Prediction Result</h1>
+
+        <p>The predicted primary Pokemon type is:</p>
+
+        <h2 class="result">{{ prediction }}</h2>
+
+        <p>
+            Your Pokemon type prediction has been
+            generated using the trained Random Forest model.
+        </p>
+
+        <a href="/predict" class="btn">
+            Try Another Prediction
+        </a>
+
+        <br><br>
+
+        <a href="/">Back to Home</a>
+
+    </div>
+
+</body>
+
+</html>
